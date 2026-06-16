@@ -1,0 +1,89 @@
+---
+title: "W06-Reflection Essay-Introduction to Positron"
+author: "Yushan Huang"
+date: "June 12, 2026"
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# Introduction
+
+This reflection summarizes what I learned from the Positron tutorials, including its interface, AI capabilities, and comparison with RStudio.
+
+::: {.callout-note}
+This report was created using Quarto in Positron and rendered as an HTML document.
+:::
+
+# Prompt 1: Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?
+
+## Response
+
+After watching the tutorials and exploring Positron, I found several advantages compared with RStudio. Positron combines many familiar features from RStudio with the flexibility of Visual Studio Code. The interface feels more modern, supports both R and Python workflows, and provides better integration with Git and AI-powered tools.
+
+> Positron combines the strengths of RStudio and VS Code into a modern data science environment.
+
+### Comparison Table
+
+| Feature | Positron | RStudio |
+|----------|----------|----------|
+| AI Integration | Built-in | Limited |
+| Python Support | Excellent | Moderate |
+| Git Integration | Strong | Basic |
+| Interface | Modern | Traditional |
+
+# Prompt 2: Describe the various ways you can use AI inside Positron. Some are free while others are not.
+
+## Response
+
+Positron includes several AI-powered features that can improve productivity and support data science workflows.
+
+| AI Tool | Purpose |
+|----------|----------|
+| Positron Assistant | AI chat and coding support |
+| Inline Code Suggestions | Automatic code completion |
+| Databot | Exploratory data analysis |
+| Debugging Support | Identifying and fixing errors |
+| Bring Your Own LLM | Connect ChatGPT, Claude, and other models |
+
+Some AI tools are free, while others require subscriptions or API access.
+
+# Prompt 3: Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?
+
+## Response
+
+I have explored GitHub Copilot and the Positron Assistant. Among these tools, GitHub Copilot appears to be the most beneficial because it provides real-time coding suggestions and reduces repetitive typing. It can also help me learn new functions and coding techniques while working on assignments.
+
+# Prompt 4: GitHub Copilot Reflection
+
+## Prompt
+
+Apply for GitHub Education and take a screenshot showing acceptance into the education program. Play with GitHub Copilot and discuss whether it is helpful or distracting.
+
+## Response
+
+GitHub Copilot was generally helpful during my exploration. It provided useful code suggestions, reduced typing effort, and sometimes suggested functions that I did not know. However, it can occasionally be distracting because the suggestions are not always correct. Therefore, I think Copilot works best as a learning assistant rather than a replacement for understanding code.
+
+GitHub Copilot is available to verified students through GitHub Education.[^1]
+
+[^1]: GitHub Student Developer Pack.
+
+# Prompt 5: GitHub Pages URL
+
+## Response
+
+I applied for GitHub Education and was approved as a student. This approval provides access to educational benefits, including GitHub Copilot and the Student Developer Pack.
+
+
+![GitHub Education Application](github-education.png)
+
+
+# GitHub Copilot Testing
+create a scatter plot using mtcars
